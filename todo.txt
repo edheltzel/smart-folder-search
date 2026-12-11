@@ -1,0 +1,2 @@
+2026-12-11 Capture 3-6 Store screenshots into metadata/ with Raycast Capture Window (2000x1250) +smart-folder-search
+2026-12-11 Replace Apple SmartFolderIcon with original 512px icon before Store submission +smart-folder-search

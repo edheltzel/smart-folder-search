@@ -3,7 +3,7 @@
   "name": "smart-folder-search",
   "title": "Smart Folder Search",
   "description": "Search the files inside your Finder smart folders, and create, edit, rename or delete smart folders on macOS.",
-  "icon": "smart-folder.png",
+  "icon": "smart-folder-search.png",
   "author": "edheltzel",
   "platforms": [
     "macOS"
